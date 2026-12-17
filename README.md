@@ -1,4 +1,4 @@
-# Inflacion Colombia – Noviembre 2026 (PostgreSQL)
+# IPC Colombia – noviembre 2026 (PostgreSQL)
 
 Limpieza, modelo de datos en SQL y hallazgos sobre la inflación en Colombia, a partir del anexo del **Índice de Precios al Consumidor (IPC)** publicado por el DANE (actualizado el 7 de diciembre de 2026).
 
