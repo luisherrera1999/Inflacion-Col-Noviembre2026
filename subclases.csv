@@ -1,0 +1,189 @@
+codigo,cod_division,subclase_corta,subclase,indice,var_mensual,var_ano_corrido,var_anual,contrib_mensual,contrib_ano_corrido,contrib_anual
+01110100,01,Arroz,Arroz,157.09,1.31,1.83,0.92,0.01,0.02,0.01
+01110200,01,Pastas Alimenticias,Pastas Alimenticias,155.4,0.06,2.52,2.2,0.0,0.0,0.0
+01110300,01,Avena Y Sus Derivados,Avena Y Sus Derivados,133.19,-0.07,2.16,2.18,0.0,0.0,0.0
+01110500,01,Trigo Y Sus Derivados,Trigo Y Sus Derivados,152.02,0.14,0.41,0.41,0.0,0.0,0.0
+01110600,01,Maíz Y Sus Derivados,Maíz Y Sus Derivados,132.76,0.16,5.12,5.08,0.0,0.0,0.0
+01110800,01,Pan,Pan,185.0,0.11,6.83,6.98,0.0,0.05,0.05
+01119800,01,"Otras Harinas, Cereales Y Almidones","Otras Harinas, Cereales Y Almidones",185.63,0.29,7.44,7.47,0.0,0.03,0.03
+01119900,01,Otros Productos De Panadería,Otros Productos De Panadería,191.38,0.2,3.3,3.43,0.0,0.01,0.01
+01120100,01,Carne De Res Y Derivados,Carne De Res Y Derivados,222.53,0.37,11.93,12.66,0.01,0.29,0.31
+01120200,01,Carne De Cerdo Y Derivados,Carne De Cerdo Y Derivados,155.55,-0.95,-6.56,-6.76,0.0,-0.03,-0.04
+01120300,01,Carne De Aves,Carne De Aves,184.4,-0.12,3.05,2.85,0.0,0.04,0.04
+01120500,01,"Carnes Preparadas, Charcutería Y Otros Productos Conteniendo C…","Carnes Preparadas, Charcutería Y Otros Productos Conteniendo Carne",206.81,-0.3,4.72,4.95,0.0,0.02,0.03
+01130300,01,Productos de rio y mar,Productos de rio y mar (incluye pescados y camarones frescos o congelados y pescado enlatado como sardinas y atún),166.68,-0.05,0.88,0.68,0.0,0.01,0.0
+01140100,01,Leche,Leche,215.77,0.73,8.54,8.82,0.01,0.11,0.12
+01140200,01,Quesos Y Productos Afines,Quesos Y Productos Afines,188.54,0.28,4.93,6.78,0.0,0.03,0.04
+01140500,01,Huevos,Huevos,177.61,3.13,12.01,10.92,0.02,0.08,0.08
+01149900,01,Otros Derivados De La Leche,Otros Derivados De La Leche,186.09,0.92,10.82,11.49,0.0,0.03,0.03
+01150100,01,Aceites Comestibles,Aceites Comestibles,181.88,-0.04,-1.47,-1.75,0.0,-0.01,-0.01
+01150200,01,Mantequilla De Vaca,Mantequilla De Vaca,268.1,0.35,6.89,8.25,0.0,0.01,0.01
+01150500,01,Margarinas y grasas animales y vegetales,Margarinas y grasas animales y vegetales,156.91,0.24,1.97,2.37,0.0,0.0,0.0
+01160200,01,Frutas Congeladas O En Pulpa,Frutas Congeladas O En Pulpa,159.47,0.44,7.49,6.57,0.0,0.0,0.0
+01160300,01,"Frutos Secos Y Nueces, Cáscaras De Frutas Y Semillas Comestibl…","Frutos Secos Y Nueces, Cáscaras De Frutas Y Semillas Comestibles",171.04,-2.14,-1.2,-0.78,0.0,0.0,0.0
+01160500,01,Naranjas,Naranjas,286.32,-3.45,23.25,24.79,0.0,0.02,0.02
+01160600,01,Bananos,Bananos,208.32,3.73,2.73,1.76,0.0,0.0,0.0
+01160700,01,Tomate de árbol,Tomate de árbol,217.31,-12.06,27.93,24.71,-0.01,0.02,0.02
+01160800,01,Moras,Moras,223.51,5.3,34.79,38.42,0.0,0.03,0.03
+01160900,01,Frutas frescas,Frutas frescas,345.68,-2.66,24.45,19.02,-0.04,0.31,0.26
+01170200,01,Legumbres Secas,Legumbres Secas,150.91,-0.68,-12.52,-12.92,0.0,-0.03,-0.04
+01170300,01,Legumbres Y Hortalizas En Conserva Y Deshidratadas,Legumbres Y Hortalizas En Conserva Y Deshidratadas,186.66,0.23,2.26,2.5,0.0,0.0,0.0
+01170400,01,Plátanos,Plátanos,209.87,7.44,0.03,3.56,0.03,0.0,0.01
+01170500,01,Papas,Papas,311.82,6.37,93.1,102.16,0.03,0.29,0.31
+01170600,01,Yuca Para Consumo En El Hogar,Yuca Para Consumo En El Hogar,206.97,-0.32,2.76,3.26,0.0,0.0,0.0
+01171100,01,"Productos Derivados De Los Tubérculos, Raíces Y Plátanos","Productos Derivados De Los Tubérculos, Raíces Y Plátanos",187.67,0.14,3.83,3.82,0.0,0.0,0.0
+01171200,01,"Arracacha, ñame y otros tubérculos","Arracacha, ñame y otros tubérculos",297.27,2.43,67.18,68.97,0.0,0.02,0.02
+01171300,01,Tomate,Tomate,229.07,-5.98,43.16,63.03,-0.02,0.08,0.1
+01171400,01,Cebolla,Cebolla,198.95,-6.87,12.35,4.5,-0.02,0.03,0.01
+01171500,01,Zanahoria,Zanahoria,180.37,-3.89,-14.02,-26.46,0.0,-0.01,-0.02
+01171600,01,Hortalizas y legumbres frescas,Hortalizas y legumbres frescas,273.09,-1.32,15.89,17.19,-0.01,0.08,0.09
+01180100,01,Azúcar Y Otros Endulzantes,Azúcar Y Otros Endulzantes,161.01,0.23,-5.34,-6.5,0.0,-0.02,-0.02
+01180200,01,Panela Cruda Para Consumo En El Hogar,Panela Cruda Para Consumo En El Hogar,198.57,-0.22,0.51,0.32,0.0,0.0,0.0
+01180300,01,"Jaleas, Mermeladas, Miel Y Similares","Jaleas, Mermeladas, Miel Y Similares",190.42,-0.03,3.33,3.73,0.0,0.0,0.0
+01180500,01,"Dulces, Confites, Caramelos, Bombones, Chocolatinas, Chicles, …","Dulces, Confites, Caramelos, Bombones, Chocolatinas, Chicles, Masmelos, Cocadas Para Consumo En El Hogar",292.31,0.49,-17.72,-17.75,0.0,-0.03,-0.03
+01180600,01,"Helados, Conos, Paletas, Vasitos, Refrescos Congelados Y Torta…","Helados, Conos, Paletas, Vasitos, Refrescos Congelados Y Tortas Heladas Para Consumo En El Hogar",186.25,-0.03,4.27,5.18,0.0,0.0,0.0
+01180700,01,"Gelatinas, Flanes Y Pudines En Polvo Para Preparar","Gelatinas, Flanes Y Pudines En Polvo Para Preparar",231.33,0.11,2.54,2.51,0.0,0.0,0.0
+01190100,01,"Salsas, Pastas Y Aderezos","Salsas, Pastas Y Aderezos",173.81,-0.81,1.9,1.64,0.0,0.0,0.0
+01190200,01,Sal,Sal,246.36,0.22,10.38,10.69,0.0,0.0,0.0
+01190500,01,"Sopas, Cremas, Caldos Y Consomés","Sopas, Cremas, Caldos Y Consomés",157.87,0.11,4.02,3.92,0.0,0.0,0.0
+01190600,01,"Frituras: papas fritas, chitos, maizitos, patacones, besitos, …","Frituras: papas fritas, chitos, maizitos, patacones, besitos, etc., para consumo en el hogar",217.7,0.09,7.3,7.42,0.0,0.01,0.01
+01190800,01,Condimentos y hierbas culinarias,Condimentos y hierbas culinarias,190.15,1.08,12.63,11.38,0.0,0.01,0.01
+01191100,01,Leche En Polvo Para Lactantes,Leche En Polvo Para Lactantes,187.58,0.21,5.81,6.1,0.0,0.0,0.0
+01199900,01,"Otros Alimentos Precocidos Y Preparados: Ajiaco, Lenteja, Frij…","Otros Alimentos Precocidos Y Preparados: Ajiaco, Lenteja, Frijol, Lechona Enlatada Y Similares",213.28,0.14,1.26,1.28,0.0,0.0,0.0
+01210100,01,Café Y Productos A Base De Café,Café Y Productos A Base De Café,279.79,0.06,-4.98,-5.06,0.0,-0.02,-0.02
+01210200,01,Chocolate Y Productos A Base De Chocolate,Chocolate Y Productos A Base De Chocolate,300.15,0.5,-2.58,-2.6,0.0,-0.01,-0.01
+01210300,01,Té E Infusiones,Té E Infusiones (Para Bebidas Calientes),166.16,0.16,8.9,7.22,0.0,0.0,0.0
+01220100,01,Agua Mineral,Agua Mineral (Con Y Sin Gas) Para Consumo En El Hogar,164.94,0.58,7.37,6.73,0.0,0.01,0.01
+01220600,01,Refrescos Líquidos Empacados,"Refrescos Líquidos Empacados (Jugos, Té Fríos Y Bebidas Hidratantes)",175.27,0.85,4.24,4.91,0.0,0.01,0.01
+01220700,01,Concentrados Para Preparar Refrescos,Concentrados Para Preparar Refrescos,219.54,0.22,1.95,2.11,0.0,0.0,0.0
+01221100,01,Gaseosas y maltas para consumo en el hogar,Gaseosas y maltas para consumo en el hogar,191.13,1.72,4.33,4.59,0.01,0.02,0.02
+01221200,01,"Bebidas energizantes y a base de arroz, soya, coco y similares","Bebidas energizantes y a base de arroz, soya, coco y similares",156.92,0.46,5.77,5.98,0.0,0.0,0.0
+02110100,02,Aguardiente,Aguardiente,163.17,0.17,7.93,8.12,0.0,0.01,0.01
+02110500,02,"Whisky, ron, brandy, vodka, ginebra, coñac, tequila, cremas de…","Whisky, ron, brandy, vodka, ginebra, coñac, tequila, cremas de licor y aperitivos",155.85,-0.06,3.34,2.96,0.0,0.01,0.01
+02120100,02,"Vino, Champaña, Jerez Y Aperitivos A Base De Vino Para Consumo…","Vino, Champaña, Jerez Y Aperitivos A Base De Vino Para Consumo En El Hogar",162.72,0.48,5.43,5.07,0.0,0.0,0.0
+02130100,02,Cerveza Y Refajo,Cerveza Y Refajo,157.15,0.46,4.74,5.39,0.0,0.05,0.05
+02210100,02,"Cigarrillos, tabaco y derivados","Cigarrillos, tabaco y derivados",219.15,0.1,10.55,11.27,0.0,0.02,0.02
+03120100,03,Prendas De Vestir Para Hombre,Prendas De Vestir Para Hombre,122.77,0.22,3.37,3.7,0.0,0.03,0.03
+03120200,03,Prendas De Vestir Para Mujer,Prendas De Vestir Para Mujer,100.38,-0.28,1.19,1.36,0.0,0.01,0.01
+03120500,03,Prendas De Vestir Para Bebés,Prendas De Vestir Para Bebés,123.08,0.05,2.08,2.64,0.0,0.0,0.0
+03120600,03,Uniformes,Uniformes,161.82,0.0,6.47,6.47,0.0,0.02,0.02
+03120700,03,Prendas de vestir para niña y niño,Prendas de vestir para niña y niño,120.69,-0.23,2.46,2.89,0.0,0.01,0.01
+03131000,03,"Otros artículos y accesorios de vestir para hombre y mujer, in…","Otros artículos y accesorios de vestir para hombre y mujer, incluyendo artículos de vestir para adulto y bebé y materiales",126.47,-0.36,2.4,2.74,0.0,0.0,0.0
+03140200,03,Lavado Y Planchado De Ropa,Lavado Y Planchado De Ropa,169.47,0.47,9.65,9.72,0.0,0.01,0.01
+03210100,03,Calzado Para Hombre,Calzado Para Hombre,115.79,-0.45,1.66,1.72,0.0,0.01,0.01
+03210200,03,Calzado Para Mujer,Calzado Para Mujer,114.13,0.23,2.78,2.99,0.0,0.01,0.01
+03210700,03,Calzado para niño y niña,Calzado para niño y niña,114.72,-0.04,1.22,1.74,0.0,0.0,0.0
+04130100,04,Arriendo efectivo,Arriendo efectivo,140.57,0.39,4.93,5.3,0.04,0.46,0.49
+04230100,04,Arriendo imputado,Arriendo imputado,139.78,0.34,4.78,5.14,0.04,0.61,0.66
+04310100,04,Materiales Para La Conservación Y La Reparación De La Vivienda,Materiales Para La Conservación Y La Reparación De La Vivienda,172.58,-0.14,2.19,2.74,0.0,0.0,0.0
+04410100,04,Suministro De Agua,Suministro De Agua,165.76,0.04,-1.0,-1.38,0.0,-0.02,-0.03
+04420100,04,Recogida De Basuras,Recogida De Basuras,214.17,0.65,16.38,15.81,0.0,0.08,0.08
+04430100,04,Alcantarillado,Alcantarillado,190.61,0.03,10.63,11.29,0.0,0.06,0.06
+04440100,04,Servicios Relacionados Con La Copropiedad,Servicios Relacionados Con La Copropiedad,193.33,0.0,16.99,17.05,0.0,0.21,0.21
+04510100,04,Electricidad,Electricidad,197.14,4.01,12.03,11.15,0.14,0.41,0.38
+04520300,04,Gas,Gas,189.8,3.21,8.21,6.29,0.04,0.1,0.08
+05110100,05,Muebles,Muebles,143.5,0.03,4.37,4.48,0.0,0.02,0.02
+05110200,05,Equipo De Iluminación,Equipo De Iluminación,154.95,0.13,3.36,4.07,0.0,0.0,0.0
+05119900,05,Otros Artículos De Decoración,Otros Artículos De Decoración,99.9,0.04,-7.57,-7.1,0.0,0.0,0.0
+05210200,05,Ropa confeccionada para cama,Ropa confeccionada para cama,124.34,-0.14,1.4,1.26,0.0,0.0,0.0
+05210700,05,Ropa de tocador y productos textiles del hogar,Ropa de tocador y productos textiles del hogar,145.96,-0.21,2.23,2.44,0.0,0.0,0.0
+05310100,05,"Neveras, Refrigeradores Y Congeladores","Neveras, Refrigeradores Y Congeladores",121.03,-0.56,-4.71,-5.2,0.0,-0.01,-0.01
+05310200,05,"Lavadoras, Secadoras Y Lava-Vajillas","Lavadoras, Secadoras Y Lava-Vajillas",89.71,-1.28,-6.72,-7.61,0.0,-0.01,-0.01
+05310300,05,"Estufas, Hornos Y Pipetas De Gas","Estufas, Hornos Y Pipetas De Gas",141.3,-0.25,2.84,2.3,0.0,0.0,0.0
+05320100,05,Aparatos Eléctricos Pequeños Para El Hogar,Aparatos Eléctricos Pequeños Para El Hogar,118.95,-0.49,-3.36,-3.91,0.0,0.0,0.0
+05410100,05,"Cristalería y vajilla Artículos, vajillas y utensilios de vidr…","Cristalería y vajilla Artículos, vajillas y utensilios de vidrio, cristal, porcelana y cerámica para el hogar",135.2,-0.22,2.28,1.82,0.0,0.0,0.0
+05410300,05,Utensilios de cocina y menaje no eléctricos,Utensilios de cocina y menaje no eléctricos,147.49,0.25,5.07,5.32,0.0,0.0,0.0
+05520300,05,Accesorios Eléctricos Pequeños,Accesorios Eléctricos Pequeños,106.16,-0.14,0.35,0.3,0.0,0.0,0.0
+05610100,05,Productos De Limpieza Y Mantenimiento,Productos De Limpieza Y Mantenimiento,166.17,0.23,5.76,5.48,0.0,0.08,0.08
+05610200,05,Elementos De Aseo,Elementos De Aseo,145.92,-0.06,4.59,4.72,0.0,0.01,0.01
+05610400,05,"Artículos De Ferretería: Puntillas, Clavos, Tornillos, Tuercas…","Artículos De Ferretería: Puntillas, Clavos, Tornillos, Tuercas, Brocas, Brochas, Pinceles, Lijas Y Otros.",122.61,1.48,0.32,-0.6,0.0,0.0,0.0
+05610600,05,Productos desechables y no duraderos para el hogar,Productos desechables y no duraderos para el hogar,148.72,0.02,4.42,4.88,0.0,0.01,0.01
+05620100,05,Servicio Doméstico,Servicio Doméstico,170.75,0.11,14.0,14.1,0.0,0.15,0.15
+06110300,06,Productos farmacéuticos y dermatológicos,Productos farmacéuticos y dermatológicos,166.15,0.57,5.81,6.38,0.01,0.06,0.07
+06120100,06,Elementos Implementos Médicos,Elementos Implementos Médicos,103.28,0.44,5.2,6.32,0.0,0.0,0.0
+06130100,06,Artefactos Y Equipo Terapéutico Y Su Reparación,Artefactos Y Equipo Terapéutico Y Su Reparación,153.58,0.47,6.91,7.24,0.0,0.01,0.01
+06210100,06,Consulta Médica General Con Médico Particular,Consulta Médica General Con Médico Particular,166.71,0.07,9.13,9.35,0.0,0.01,0.01
+06210500,06,Consulta médica con médico especialista particular,"Consulta médica con médico especialista particular (incluye ortodoncia): pediatría, oftalmología, ginecología, siquiatría, traumatología, cardiología y otros especialistas",157.08,0.25,9.07,9.27,0.0,0.02,0.02
+06220100,06,Servicios Odontológicos Con Odontólogos Particulares: Consulta…,"Servicios Odontológicos Con Odontólogos Particulares: Consultas, Profilaxis, Exodoncias (Extracción), Amalgamas, Sellantes, Fluorización.",165.5,1.25,10.22,10.29,0.0,0.02,0.02
+06230100,06,Servicios Para Particulares En Centros De Rayos X: Radiografías,"Servicios Para Particulares En Centros De Rayos X: Radiografías (Incluyendo Las Dentales), Urografías, Mamografías, Electrocardiogramas Y Otras Imágenes Diagnósticas",144.82,0.12,7.16,7.02,0.0,0.0,0.0
+06230200,06,"Exámenes De Laboratorio Para Particulares: De Sangre, Bacterio…","Exámenes De Laboratorio Para Particulares: De Sangre, Bacteriológicos, Etc.",150.11,0.17,7.08,6.96,0.0,0.0,0.0
+06230300,06,Servicios Médicos Auxiliares No Hospitalarios,Servicios Médicos Auxiliares No Hospitalarios,157.87,0.04,7.74,8.55,0.0,0.0,0.0
+06310300,06,Servicios médicos menores,"Servicios médicos menores (pequeña cirugía, cirugía ambulatoria, urgencias, etc.)",160.15,0.16,3.99,4.89,0.0,0.0,0.0
+07110100,07,Vehículo Particular Nuevo O Usado,Vehículo Particular Nuevo O Usado,136.61,-1.0,-4.98,-4.95,-0.02,-0.12,-0.12
+07120100,07,Motos Y Bicicletas Con Motor Nuevas O Usadas,Motos Y Bicicletas Con Motor Nuevas O Usadas,156.44,0.02,-0.54,-0.43,0.0,0.0,0.0
+07130100,07,Compra De Bicicletas Nuevas O Usadas,Compra De Bicicletas Nuevas O Usadas (Excepto Para Niños),127.21,0.03,-1.38,-1.53,0.0,0.0,0.0
+07210100,07,"Llantas Y Neumáticos, Rines Para Vehículo","Llantas Y Neumáticos, Rines Para Vehículo",140.16,-0.21,-1.92,-2.26,0.0,0.0,0.0
+07210300,07,Productos Para La Limpieza Y Conservación Del Vehículo: Pintur…,"Productos Para La Limpieza Y Conservación Del Vehículo: Pintura, Limpiadores, Selladores, Shampoo, Ceras, Ambientadores, Eliminador De Olores, Pañitos Húmedos Para Vehículos, Etc.",155.0,1.14,1.34,2.41,0.0,0.0,0.0
+07210600,07,"Piezas Para Bicicleta: Llantas, Neumáticos, Rines, Manzanas, C…","Piezas Para Bicicleta: Llantas, Neumáticos, Rines, Manzanas, Cadenas, Cambios, Piñones, Guallas, Sillines, Candados Y Cable Candado, Luces, Etc.",159.53,-0.27,6.73,4.0,0.0,0.0,0.0
+07219900,07,Otras Piezas De Repuesto Para Vehículo,Otras Piezas De Repuesto Para Vehículo,133.59,0.31,0.63,0.48,0.0,0.0,0.0
+07220400,07,"Aditivos, Valvulinas, Líquido Para Frenos, Refrigerantes, Agua…","Aditivos, Valvulinas, Líquido Para Frenos, Refrigerantes, Agua Para Batería, Etc.",155.03,0.68,3.1,2.97,0.0,0.0,0.0
+07220500,07,Combustibles para vehículos,Combustibles para vehículos,176.71,0.23,0.86,1.35,0.01,0.03,0.04
+07230100,07,"Mantenimiento Y Reparaciones Efectuadas En El Taller: Engrase,…","Mantenimiento Y Reparaciones Efectuadas En El Taller: Engrase, Sincronización, Revisiones Técnicas, Instalaciones De Partes Y Accesorios, Balanceo De Ruedas, Despinchada, Lavado Y Polichado, Servicios De Grúa, Etc.",158.17,0.3,9.94,10.79,0.0,0.05,0.05
+07230200,07,Compra Y Cambio De Aceite,Compra Y Cambio De Aceite,179.67,0.55,6.2,6.26,0.0,0.01,0.01
+07230300,07,Servicios De Latonería Y Pintura,Servicios De Latonería Y Pintura,150.37,0.26,2.29,2.37,0.0,0.0,0.0
+07240100,07,Parqueaderos,Parqueaderos,155.14,0.2,8.83,8.94,0.0,0.03,0.03
+07240200,07,Peajes,Peajes,167.4,0.0,7.29,7.29,0.0,0.01,0.01
+07240300,07,"Gastos Reglamentarios Relacionados Con La Propiedad, Manejo Y …","Gastos Reglamentarios Relacionados Con La Propiedad, Manejo Y Alquiler De Vehículos",178.91,-0.02,8.08,8.32,0.0,0.01,0.01
+07330100,07,Transporte De Pasajeros Y Equipaje En Avión,Transporte De Pasajeros Y Equipaje En Avión (Incluye Pagos Por Exceso De Equipaje),134.65,4.41,12.98,13.78,0.01,0.02,0.03
+07371000,07,Transporte urbano,Transporte urbano (incluye tren y metro),174.19,0.05,10.5,10.65,0.0,0.5,0.51
+07372000,07,"Transporte intermunicipal, interveredal e interIPC","Transporte intermunicipal, interveredal e interIPC",199.37,-1.77,4.58,11.8,-0.01,0.02,0.05
+07373000,07,Transporte escolar,Transporte escolar,189.83,0.0,9.04,9.04,0.0,0.04,0.04
+08210200,08,"Equipos de telefonía móvil, similares y reparación","Equipos de telefonía móvil, similares y reparación",41.44,0.91,-3.93,-5.56,0.0,0.0,-0.01
+08310400,08,Servicios de comunicación fija y móvil y provisión a internet,Servicios de comunicación fija y móvil y provisión a internet,99.5,0.0,4.45,4.56,0.0,0.11,0.11
+09110100,09,"Equipo Para La Recepción, Grabación Y Reproducción De Sonido Ú…","Equipo Para La Recepción, Grabación Y Reproducción De Sonido Únicamente",75.69,-0.91,-6.45,-7.46,0.0,0.0,0.0
+09110200,09,"Equipo Para La Grabación, Recepción Y Reproducción De Imagen Y…","Equipo Para La Grabación, Recepción Y Reproducción De Imagen Y Sonido",67.56,-0.76,-12.26,-13.75,0.0,-0.01,-0.02
+09130100,09,Aparatos De Procesamiento De Información Y Hardware,Aparatos De Procesamiento De Información Y Hardware,51.21,0.96,4.46,3.28,0.0,0.0,0.0
+09310200,09,Juegos Y Juguetes Infantiles,Juegos Y Juguetes Infantiles,116.68,0.05,2.09,0.31,0.0,0.0,0.0
+09310300,09,"Artículos, Adornos Y Prendas De Vestir Para Fiestas","Artículos, Adornos Y Prendas De Vestir Para Fiestas",148.65,1.11,4.86,5.6,0.0,0.01,0.01
+09330200,09,"Plantas Naturales: Ramos De Flores, Matas, Arbustos","Plantas Naturales: Ramos De Flores, Matas, Arbustos",148.25,0.5,8.64,9.09,0.0,0.0,0.0
+09340200,09,Alimentos Para Animales Domésticos Y Mascotas,Alimentos Para Animales Domésticos Y Mascotas,147.46,0.42,3.15,3.28,0.0,0.01,0.01
+09340300,09,"Productos Para Animales Domésticos Y Mascotas, Productos De Ve…","Productos Para Animales Domésticos Y Mascotas, Productos De Veterinaria, Artículos Para El Cuidado E Higiene (Shampoo, Jabón, Desodorantes) Y Accesorios Para Mascotas (Collares, Perrera, Jaula, Acuarios Y Otros)",129.99,0.42,2.73,2.97,0.0,0.0,0.0
+09350100,09,Servicios De Veterinaria Y De Otro Tipo Para Animales Doméstic…,"Servicios De Veterinaria Y De Otro Tipo Para Animales Domésticos: Cuidado, Salón De Belleza, Alojamiento, Entrenamiento, Paseadores De Perros Y Colegios Para Mascotas Etc.",192.1,0.23,11.3,11.66,0.0,0.01,0.01
+09410100,09,Servicios Recreativos,Servicios Recreativos,150.97,-0.31,10.06,10.35,0.0,0.02,0.02
+09410200,09,Servicios Prestados Por Escenarios Deportivos,Servicios Prestados Por Escenarios Deportivos,143.47,0.04,9.6,9.88,0.0,0.01,0.01
+09420100,09,Cines Y Teatros,Cines Y Teatros,158.61,0.62,5.43,10.96,0.0,0.01,0.03
+09420600,09,Suscripción y servicio de televisión por redes y cable,Suscripción y servicio de televisión por redes y cable,120.52,0.0,5.48,5.48,0.0,0.04,0.04
+09510100,09,Libros Y Lista De Útiles Escolares Completa,Libros Y Lista De Útiles Escolares Completa,125.09,-0.22,2.33,2.66,0.0,0.0,0.0
+09510200,09,Libros de texto: textos guías para clase,"Libros de texto: textos guías para clase (incluye libros de literatura, poesía, etc., requeridos en clase)",143.66,0.0,4.11,4.11,0.0,0.01,0.01
+09520400,09,Compra de periódicos,Compra de periódicos,163.44,0.0,7.17,8.19,0.0,0.01,0.01
+09530100,09,Material Impreso Diverso,Material Impreso Diverso,102.28,0.41,3.07,3.45,0.0,0.0,0.0
+09540100,09,"Artículos De Papelería: Cuadernos, Agendas, Papel Suelto Y En …","Artículos De Papelería: Cuadernos, Agendas, Papel Suelto Y En Resmas",150.44,-0.15,-1.06,-0.97,0.0,0.0,0.0
+09540200,09,Artículos Para Escribir,Artículos Para Escribir,140.9,0.1,2.26,2.59,0.0,0.0,0.0
+09540300,09,Artículos Para Pintura Y Dibujo,Artículos Para Pintura Y Dibujo,122.99,0.26,0.72,0.53,0.0,0.0,0.0
+09610300,09,"Paquetes turísticos completos, incluye paquetes de viajes de e…","Paquetes turísticos completos, incluye paquetes de viajes de excursión realizados durante un día (sin pernoctar)",127.28,-0.02,1.33,5.54,0.0,0.01,0.03
+10110400,10,Educación preescolar y básica primaria,Educación preescolar y básica primaria,176.12,0.0,8.29,8.3,0.0,0.13,0.13
+10210100,10,Educación Secundaria,Educación Secundaria,184.03,0.0,8.63,8.63,0.0,0.09,0.09
+10410100,10,"Inscripciones y matrículas en carreras técnicas, tecnológicas …","Inscripciones y matrículas en carreras técnicas, tecnológicas y universitarias",106.83,-0.03,6.62,6.62,0.0,0.06,0.06
+10410200,10,Inscripciones y matrículas en postgrados,"Inscripciones y matrículas en postgrados (especialización, maestría, doctorado)",148.6,0.0,2.71,2.71,0.0,0.01,0.01
+10419900,10,Otros gastos en educación superior,Otros gastos en educación superior,146.81,0.0,7.47,7.47,0.0,0.01,0.01
+10510100,10,Cursos de educación no formal,Cursos de educación no formal,143.76,0.0,5.42,5.42,0.0,0.01,0.01
+10510400,10,"Diplomados, educación continuada, preicfes, preuniversitarios","Diplomados, educación continuada, preicfes, preuniversitarios",150.05,0.0,-4.35,-4.35,0.0,0.0,0.0
+10510800,10,Pagos por asesorías de tareas y clases dictadas por particular…,Pagos por asesorías de tareas y clases dictadas por particulares,155.97,0.0,6.92,6.92,0.0,0.0,0.0
+11110100,11,Comidas en establecimientos de servicio a la mesa y autoservic…,"Comidas en establecimientos de servicio a la mesa y autoservicio, medios de transporte, máquinas expendedoras, puestos móviles, y lugares de esparcimiento; se incluyen también las contratadas por encargo, para llevar y por servicio a domicilio",202.57,0.63,8.42,9.8,0.05,0.64,0.74
+11110200,11,"Bebidas calientes : tinto, café con leche, chocolate, té, bebi…","Bebidas calientes : tinto, café con leche, chocolate, té, bebida achocolatada caliente, leche, agua de panela, agua aromática, avena caliente y similares para consumo inmediato, en establecimientos de servicio a la mesa y autoservicio.",216.41,1.04,13.91,15.06,0.0,0.04,0.04
+11110300,11,Gaseosa Y Otros Refrescos En Establecimientos De Servicio A La…,"Gaseosa Y Otros Refrescos En Establecimientos De Servicio A La Mesa Y Autoservicio, Medios De Transporte, Maquinas Expendedoras, Puestos Moviles, Y Lugares De Esparcimiento; Se Incluyen Tambien Las Adquiriudas Para Llevar Y Servicio A Domicilio",190.63,1.37,8.74,9.47,0.01,0.03,0.03
+11110400,11,"Comidas preparadas fuera del hogar para consumo inmediato, en …","Comidas preparadas fuera del hogar para consumo inmediato, en establecimientos de servicio a la mesa y autoservicio, puestos móviles, lugares de esparcimiento, para llevar y por servicio a domicilio",201.95,0.46,7.62,9.03,0.01,0.18,0.21
+11110700,11,"Gastos en discotecas, bares, griles, tabernas, fondas y tienda…","Gastos en discotecas, bares, griles, tabernas, fondas y tiendas dentro y al aire libre (comida, bebidas, cover)",152.9,0.21,8.6,8.93,0.0,0.03,0.03
+11120100,11,Pago Por Alimentación En Comedores,Pago Por Alimentación En Comedores,187.83,0.0,8.69,8.69,0.0,0.01,0.01
+11210100,11,"Servicios de alojamiento en hoteles, pensiones, posadas, hosta…","Servicios de alojamiento en hoteles, pensiones, posadas, hostales y moteles; alojamiento en centros de vacaciones y por motivo de enseñanza: internados",139.16,1.12,2.92,5.79,0.0,0.01,0.01
+12110100,12,Servicios Prestados En Salones De Peluquería Y Establecimiento…,Servicios Prestados En Salones De Peluquería Y Establecimientos De Cuidado Personal,177.63,0.3,9.76,10.76,0.0,0.08,0.09
+12120100,12,Aparatos Eléctricos Para El Cuidado Personal Y Su Reparación,Aparatos Eléctricos Para El Cuidado Personal Y Su Reparación,96.85,-3.13,-7.56,-8.86,0.0,0.0,0.0
+12130100,12,Artículos Para El Cuidado Y La Atención Personal,Artículos Para El Cuidado Y La Atención Personal,136.31,0.1,3.87,4.43,0.0,0.0,0.0
+12130200,12,Artículos Para Higiene Corporal,Artículos Para Higiene Corporal,147.19,-0.28,1.87,2.16,0.0,0.03,0.03
+12130300,12,Artículos Para La Higiene Oral,Artículos Para La Higiene Oral,157.13,0.08,3.19,3.67,0.0,0.01,0.01
+12130400,12,Productos De Belleza,Productos De Belleza,142.95,0.34,5.43,5.57,0.0,0.02,0.02
+12139900,12,Otros Productos Para El Aseo Personal,Otros Productos Para El Aseo Personal,142.6,-0.27,2.91,3.08,0.0,0.03,0.03
+12310100,12,"Artículos En Oro, Plata Y Piedras Preciosas Y Su Reparación","Artículos En Oro, Plata Y Piedras Preciosas Y Su Reparación",312.25,-1.03,5.53,7.82,0.0,0.01,0.01
+12310200,12,"Relojes, Cronómetros, Termómetros, Barómetros Y Su Reparación","Relojes, Cronómetros, Termómetros, Barómetros Y Su Reparación",130.16,0.05,-0.1,-0.47,0.0,0.0,0.0
+12310300,12,Artículos De Fantasía Y Su Reparación,Artículos De Fantasía Y Su Reparación,142.12,0.06,1.37,1.29,0.0,0.0,0.0
+12320100,12,Artículos De Viaje Y Otros Artículos Para El Transporte De Efe…,Artículos De Viaje Y Otros Artículos Para El Transporte De Efectos Personales,114.4,-0.23,-0.16,0.03,0.0,0.0,0.0
+12320200,12,Artículos Para Bebés Y Su Reparación,Artículos Para Bebés Y Su Reparación,68.62,-1.54,-14.07,-15.81,0.0,0.0,0.0
+12320400,12,"Artículos personales varios como: gafas de sol, lentes de cont…","Artículos personales varios como: gafas de sol, lentes de contacto cosméticos, bastones, paraguas y sombrillas, abanicos, llaveros, etc.",108.8,-0.24,0.22,-0.97,0.0,0.0,0.0
+12410100,12,Servicios de protección social dentro y fuera del hogar,Servicios de protección social dentro y fuera del hogar,143.98,-0.02,12.09,12.21,0.0,0.0,0.0
+12410200,12,"Guarderías, salacunas, cuidado de niños fuera del hogar y serv…","Guarderías, salacunas, cuidado de niños fuera del hogar y servicios de adopción",170.6,0.02,9.56,9.58,0.0,0.03,0.03
+12410300,12,Cuotas moderadoras a EPS,Cuotas moderadoras a EPS,167.08,0.0,5.34,5.34,0.0,0.0,0.0
+12530100,12,"Seguros médicos, de accidentes y medicina prepagada","Seguros médicos, de accidentes y medicina prepagada",191.88,0.0,8.96,9.25,0.0,0.01,0.01
+12540100,12,Seguros De Vehículos Y Otros Relacionados Con El Transporte,Seguros De Vehículos Y Otros Relacionados Con El Transporte,128.01,-2.28,-8.24,-8.33,0.0,-0.01,-0.01
+12620400,12,Servicios auxiliares y financieros prestados a cambio de una c…,Servicios auxiliares y financieros prestados a cambio de una comisión explicita,152.06,0.64,5.18,5.18,0.0,0.01,0.01
+12710500,12,"Certificados, documentos administrativos y pago de honorarios","Certificados, documentos administrativos y pago de honorarios",154.67,0.0,5.06,5.06,0.0,0.0,0.0
+12719900,12,Otros pagos por servicios,Otros pagos por servicios,237.05,0.61,17.42,17.59,0.0,0.01,0.01
