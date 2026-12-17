@@ -31,6 +31,8 @@ ipc-colombia-nov2026/
 │   ├── 04_hallazgos.sql              # hallazgos H1–H9 y mejoras M1–M3
 │   ├── 05_validacion.sql             # controles de calidad (todos deben decir OK)
 │   └── 06_impactos_5_anios.sql       # H10: qué ha movido más la inflación en 5 años
+├── .github/
+│   └── pull_request_template.md      # plantilla que GitHub carga al abrir un PR
 ├── scripts/
 │   ├── run_all.sh                    # crea la BD y ejecuta todo en orden
 │   └── publicar_github.sh            # primer push a GitHub
@@ -146,7 +148,107 @@ El núcleo (sin energéticos ni alimentos) bajó a 5,46 % en noviembre de 2025 y
 - La participación acumulada de `resumen_inflacion` llega a 100,01 % por redondeo del origen.
 - Los hallazgos describen noviembre de 2026; la tabla `ipc_total_anual` solo guarda el valor de noviembre de cada año.
 - Los datos originales son del DANE (https://www.dane.gov.co); cita la fuente si los reutilizas.
+
+## Contribuir: flujo de Pull Request
+
+Un *push* sube tus commits a GitHub; un *Pull Request* (PR) es la solicitud para que esos commits se integren a `main` después de una revisión. Este es el proceso completo, de principio a fin.
+
+### 1. Preparar el entorno (una sola vez)
+
+- **Si tienes permisos de escritura en el repositorio:** clónalo.
+
+  ```bash
+  git clone https://github.com/TU_USUARIO/ipc-colombia-nov2026.git
+  cd ipc-colombia-nov2026
+  ```
+
+- **Si no los tienes:** haz un *fork* desde el botón **Fork** de GitHub, clona tu copia y conecta el repositorio original como `upstream`.
+
+  ```bash
+  git clone https://github.com/TU_USUARIO/ipc-colombia-nov2026.git
+  cd ipc-colombia-nov2026
+  git remote add upstream https://github.com/USUARIO_ORIGINAL/ipc-colombia-nov2026.git
+  ```
+
+### 2. Actualizar `main` y crear una rama
+
+Nunca trabajes directamente sobre `main`.
+
+```bash
+git checkout main
+git pull origin main            # con fork: git pull upstream main
+git checkout -b feature/h11-nueva-consulta
+```
+
+Nombres de rama sugeridos: `feature/...` (consulta o análisis nuevo), `fix/...` (corrección), `data/...` (datos) y `docs/...` (documentación).
+
+### 3. Hacer el cambio y probarlo
+
+1. Edita los archivos (por ejemplo, agrega una consulta en `sql/04_hallazgos.sql` con su pregunta y su **resultado esperado** en el comentario).
+2. Prueba todo desde cero:
+
    ```bash
-   git config --global user.name "Tu Nombre"
-   git config --global user.email "tu-correo@ejemplo.com"
+   ./scripts/run_all.sh
    ```
+
+3. Confirma que todos los controles de `sql/05_validacion.sql` dicen `OK`.
+4. Si cambiaste datos en `data/`, actualiza también los conteos esperados en `02_carga_datos.sql` y `05_validacion.sql`; si cambiaste cifras o hallazgos, actualiza este README.
+
+### 4. Confirmar los cambios (commit)
+
+```bash
+git status                      # revisa qué cambió
+git add sql/ README.md          # agrega solo lo que corresponde
+git commit -m "Agrega H11: efecto del dólar en bienes durables"
+```
+
+Mensajes de commit: en una línea, en presente y diciendo qué hace el cambio (`Agrega ...`, `Corrige ...`, `Actualiza ...`).
+
+### 5. Subir la rama (push)
+
+```bash
+git push -u origin feature/h11-nueva-consulta
+```
+
+La opción `-u` conecta tu rama local con la remota; los siguientes `git push` ya no necesitan argumentos.
+
+### 6. Abrir el Pull Request
+
+**Desde la web:** entra al repositorio en GitHub. Verás un aviso amarillo con el botón **Compare & pull request**; púlsalo. Si no aparece, ve a la pestaña **Pull requests → New pull request**, elige como *base* `main` y como *compare* tu rama.
+
+**Desde la terminal** (con [GitHub CLI](https://cli.github.com/), después de `gh auth login`):
+
+```bash
+gh pr create --base main --head feature/h11-nueva-consulta \
+  --title "Agrega H11: efecto del dólar en bienes durables" \
+  --body "Agrega la consulta H11 con su resultado esperado. run_all.sh pasa y la validación da OK."
+```
+
+Al abrir el PR, GitHub carga la plantilla de [`.github/pull_request_template.md`](.github/pull_request_template.md). Complétala: qué cambia, el tipo de cambio, la lista de verificación y la salida de la prueba.
+
+### 7. Revisión y ajustes
+
+- Quien revise puede dejar comentarios. Para responder con cambios, haz commits en **la misma rama** y vuelve a hacer `git push`: el PR se actualiza solo.
+- Resuelve las conversaciones y, cuando haya aprobación, el PR queda listo para integrarse.
+
+### 8. Integrar (merge) y limpiar
+
+1. Pulsa **Merge pull request** (se recomienda *Squash and merge* para dejar un solo commit por PR).
+2. Borra la rama desde el botón **Delete branch** de GitHub.
+3. Actualiza tu copia local:
+
+   ```bash
+   git checkout main
+   git pull origin main            # con fork: git pull upstream main && git push origin main
+   git branch -d feature/h11-nueva-consulta
+   ```
+
+### Si algo sale mal
+
+| Situación | Qué hacer |
+|---|---|
+| `git push` pide credenciales | Usa un *Personal Access Token* como contraseña o autentícate con `gh auth login` |
+| `rejected ... non-fast-forward` | `git pull --rebase origin main` y vuelve a hacer `git push` |
+| Conflictos al actualizar la rama | Abre los archivos marcados con `<<<<<<<`, deja la versión correcta, luego `git add .` y `git rebase --continue` |
+| Hiciste commits en `main` por error | Crea una rama desde ahí (`git checkout -b feature/...`) y abre el PR desde esa rama |
+| `run_all.sh` falla | Lee el error de `psql`; los scripts son re-ejecutables, así que puedes corregir y repetir |
