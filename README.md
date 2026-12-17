@@ -146,30 +146,6 @@ El núcleo (sin energéticos ni alimentos) bajó a 5,46 % en noviembre de 2025 y
 - La participación acumulada de `resumen_inflacion` llega a 100,01 % por redondeo del origen.
 - Los hallazgos describen noviembre de 2026; la tabla `ipc_total_anual` solo guarda el valor de noviembre de cada año.
 - Los datos originales son del DANE (https://www.dane.gov.co); cita la fuente si los reutilizas.
-
-## Publicar en GitHub
-
-1. En GitHub, crea un repositorio **vacío** llamado `ipc-colombia-nov2026` (sin README, `.gitignore` ni licencia, porque ya vienen en el proyecto).
-2. Desde la raíz del proyecto, ejecuta el script (reemplaza `TU_USUARIO`):
-
-   ```bash
-   ./scripts/publicar_github.sh https://github.com/TU_USUARIO/ipc-colombia-nov2026.git
-   ```
-
-   O hazlo a mano:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "IPC Colombia nov-2026: datos limpios, esquema PostgreSQL, hallazgos y validaciones"
-   git branch -M main
-   git remote add origin https://github.com/TU_USUARIO/ipc-colombia-nov2026.git
-   git push -u origin main
-   ```
-
-3. Si GitHub pide credenciales, usa un *Personal Access Token* como contraseña (o autentícate con `gh auth login`).
-4. Si es la primera vez que usas git en tu equipo, configura antes tu identidad:
-
    ```bash
    git config --global user.name "Tu Nombre"
    git config --global user.email "tu-correo@ejemplo.com"
